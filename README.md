@@ -6,6 +6,60 @@ An end-to-end analysis of e-commerce sales data: data cleaning in Python, follow
 
 Kaggle: [E-commerce Sales and Customer Analytics](https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics)
 
+## Business questions
+
+The Power BI report answers the following questions.
+
+**Sales & Revenue Analytics**
+1. Product Category Performance: Which product categories generate the highest sales?
+2. Sales Trends: How have sales performance evolved over time?
+3. Customer Segment Contribution: Which customer segments contribute the most to overall sales?
+4. MoM Growth: What is the month-over-month sales growth, and how does it change over time?
+
+**Customer Acquisition Analytics**
+1. High-Value Customer Identification: Who are the highest-value customers, and which customers contribute the most to overall business revenue?
+2. Revenue by Country: Which countries generate the highest revenue, and how is revenue distributed across different markets?
+3. Customer Acquisition Cost (CAC) Trends: How does CAC change over time, and what trends can be observed throughout the reporting period?
+
+**Product, Category & Brand Analytics**
+1. Sales Performance by Product Category: Which product categories account for the largest share of total sales, and how does sales performance vary across categories?
+2. Revenue Contribution by Brand: Which brands generate the highest revenue, and how do they compare in terms of their contribution to overall business performance?
+3. Supplier Demand Analysis: Which suppliers are associated with the highest product demand?
+
+**Marketing & Orders Analytics**
+1. Sales Channel Performance: Which sales channels generate the highest revenue, and how does each channel contribute to overall sales performance?
+2. Marketing Channel Effectiveness: Which marketing channels drive the highest revenue, and how does revenue contribution vary across different marketing channels?
+3. Shipping Method Analysis: Which shipping methods are most frequently used by customers?
+
+## Dashboard
+
+The report has five pages: an overview page with the business questions, and four analysis pages.
+
+### Report Overview
+The page introduces the report and lists the business questions above.
+
+![Report Overview](dashboard/01_report_overview.png)
+
+### Sales Analysis
+Net sales, total profit and profit margin, with sales by year, quarter and month, MoM growth, sales by product category and by customer segment. Filters: country and delivery state.
+
+![Sales Analysis](dashboard/02_sales_analysis.png)
+
+### Customer Analysis
+Net sales and profit by country and age segment, customer count, CAC metrics, CAC and new customers by year, and net sales by customer state. Filters: country and customer segment.
+
+![Customer Analysis](dashboard/03_customer_analysis.png)
+
+### Product Analysis
+Product category and subcategory performance, average rating, net sales and quantity by supplier, and net sales and profit by brand. Filter: product subcategory.
+
+![Product Analysis](dashboard/04_product_analysis.png)
+
+### Orders Analysis
+Net sales and profit by sales channel, shipping method, delivery status, order status, and marketing channel, plus the number of customers by related sales count. Filters: country and customer segment.
+
+![Orders Analysis](dashboard/05_orders_analysis.png)
+
 ## Project structure
 
 ```
@@ -17,8 +71,9 @@ Kaggle: [E-commerce Sales and Customer Analytics](https://www.kaggle.com/dataset
 │       └── sales_cleaned.csv         # Cleaned sales table used by Power BI
 ├── notebooks/
 │   └── E-commerce_Sales_Analysis.ipynb   # Python: loading, exploration, cleaning
+├── dashboard/                        # Screenshots of the Power BI report pages
 └── powerbi/
-    └── E-commerce.pbix               # Power BI: data model, measures, dashboard
+    └── E-commerce.pbix               # Power BI: data model, visuals, report pages
 ```
 
 ## Workflow
