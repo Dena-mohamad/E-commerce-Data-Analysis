@@ -6,6 +6,17 @@ An end-to-end analysis of e-commerce sales data: data cleaning in Python, follow
 
 Kaggle: [E-commerce Sales and Customer Analytics](https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics)
 
+## Key findings
+
+Full presentation: [`presentation/E-commerce_Key_Findings.pptx`](presentation/E-commerce_Key_Findings.pptx)
+
+1. **Electronics leads product categories** with 41M in net sales, about 21% of the total.
+2. **Sales peak at the end of the year.** November has the highest MoM growth (+47%), and December is the highest sales month.
+3. **The 60+ age segment is the most valuable** customer group. Customers under 20 are the lowest.
+4. **Customer acquisition cost is falling**, but new customers are falling too. The cause needs checking before it is treated as a win.
+5. **Amazon Supplier has the highest product demand.**
+6. **Organic search is the top marketing channel** by net sales.
+
 ## Business questions
 
 The Power BI report answers the following questions.
@@ -60,6 +71,12 @@ Net sales and profit by sales channel, shipping method, delivery status, order s
 
 ![Orders Analysis](dashboard/05_orders_analysis.png)
 
+## Data model
+
+The Power BI model connects the sales and orders tables to the customers and products tables, with two calendar tables for dates.
+
+![Data model](dashboard/06_data_model.png)
+
 ## Project structure
 
 ```
@@ -71,7 +88,9 @@ Net sales and profit by sales channel, shipping method, delivery status, order s
 │       └── sales_cleaned.csv         # Cleaned sales table used by Power BI
 ├── notebooks/
 │   └── E-commerce_Sales_Analysis.ipynb   # Python: loading, exploration, cleaning
-├── dashboard/                        # Screenshots of the Power BI report pages
+├── dashboard/                        # Screenshots of the Power BI report pages and data model
+├── presentation/
+│   └── E-commerce_Key_Findings.pptx  # Findings and recommendations deck
 └── powerbi/
     └── E-commerce.pbix               # Power BI: data model, visuals, report pages
 ```
